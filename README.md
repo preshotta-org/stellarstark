@@ -1,8 +1,12 @@
 # StellarStark
 
-An AI-powered backend agent that plugs into the [WordBloc](https://wordbloc.vercel.app/) game to study kids' learning ability, recommend personalized words, and make the game smarter over time.
+An AI-powered learning service for the [WordBloc](https://wordbloc.vercel.app/) phonics game. It uses consented learning activity to recommend practice words and adjust difficulty, helping learners build foundational reading skills.
 
-Repository: [preshotta/stellarstark](https://github.com/preshotta/stellarstark)
+## Relevance to the Stellar community
+
+StellarStark offers an open education use case for builders exploring accessible, privacy-conscious applications. Its consent gate, data export and deletion controls, configurable retention, and deterministic fallbacks provide practical patterns for education software that handles sensitive learner data.
+
+The current project is an application-layer service and does not integrate with Stellar or Soroban. It does not write learner data to a blockchain. Stellar developers can use it as a reference or propose integrations that preserve this privacy boundary.
 
 ---
 
@@ -10,14 +14,14 @@ Repository: [preshotta/stellarstark](https://github.com/preshotta/stellarstark)
 
 | Feature | Description |
 |---|---|
-| **Learning Profiler** | Tracks every word attempt, success rate, time taken, and phonics patterns per student |
-| **Adaptive Difficulty** | Auto-adjusts word difficulty in real-time based on session performance |
+| **Learning Profiler** | Records word attempts, accuracy, response time, and phonics patterns for each consented student profile |
+| **Adaptive Difficulty** | Adjusts word difficulty based on session performance |
 | **Onboarding Diagnostic** | Short adaptive diagnostic (max 10 questions) that calibrates starting difficulty and estimates initial phonics struggles |
 | **Word Recommender** | Suggests next words based on phonics gaps, preferred themes, and difficulty level |
 | **Spaced Repetition** | SM-2 algorithm resurfaces forgotten words at optimal intervals (1 → 3 → 7 → 14 days) |
 | **Struggle Detection** | Identifies phonics patterns the kid consistently gets wrong (e.g. digraph-sh, silent-gh) |
 | **Progressive Hints** | 3-level hint system: theme hint → first letter → first + last letter |
-| **Story Mode** | Generates a short 3-sentence story using words the kid just learned (via AWS Bedrock) |
+| **Story Mode** | Generates a short three-sentence story using words the learner has practiced (via AWS Bedrock) |
 | **Encouragement Engine** | Detects frustration (3+ consecutive failures) and switches to easier words |
 | **Parent/Teacher Dashboard** | Weekly report with mastered words, weak spots, and actionable recommendations |
 | **Phonics Neighbors** | Finds words that share phonics patterns to build word families |
