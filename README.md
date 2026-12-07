@@ -1,6 +1,8 @@
-# WordBloc AI Learning Agent
+# StellarStark
 
 An AI-powered backend agent that plugs into the [WordBloc](https://wordbloc.vercel.app/) game to study kids' learning ability, recommend personalized words, and make the game smarter over time.
+
+Repository: [preshotta/stellarstark](https://github.com/preshotta/stellarstark)
 
 ---
 
@@ -29,7 +31,7 @@ An AI-powered backend agent that plugs into the [WordBloc](https://wordbloc.verc
 ## Project Structure
 
 ```
-eduAgent/
+stellarstark/
 ├── agent/
 │   ├── profiler.py          # Consented student profile tracker (SM-2 spaced repetition)
 │   ├── privacy.py           # Complete export, deletion, and retention controls

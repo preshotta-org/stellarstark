@@ -5,7 +5,7 @@
 If you discover a security vulnerability in this project, please report it privately. **Do not disclose it publicly until we have had a chance to address it.**
 
 To report a vulnerability, please open a GitHub Security Advisory at:
-https://github.com/DogStark/aiEdu/security/advisories/new
+https://github.com/preshotta/stellarstark/security/advisories/new
 
 Alternatively, you can email the maintainers directly (see the repository's `.github/CODEOWNERS` or recent commit authors for contact information).
 
