@@ -1,5 +1,5 @@
 [project]
-name = "wordbloc-ai-agent"
+name = "stellarstark"
 version = "1.1.0"
 description = "WordBloc AI Learning Agent — adaptive phonics tutoring API."
 requires-python = ">=3.11,<3.13"
@@ -25,11 +25,9 @@ module = ["boto3", "botocore.*"]
 ignore_missing_imports = true
 
 # --- Temporary per-module exceptions -----------------------------------
-# These modules have pre-existing type errors that predate issue #28 (which
-# added first-party type checking to CI) and are out of scope for it — see
-# https://github.com/DogStark/aiEdu/issues/28 for the follow-up to fix each
-# module's underlying issues and remove its entry below. Do not add new
-# entries here without linking a tracking issue; fix the type error instead.
+# These modules have pre-existing type errors that predate first-party type
+# checking in CI and are out of scope for that change. Do not add new entries
+# here without linking a tracking issue; fix the type error instead.
 [[tool.mypy.overrides]]
 module = [
     "agent.profiler",
